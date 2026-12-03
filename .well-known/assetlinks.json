@@ -1,0 +1,30 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zebjus.waterlevel",
+      "sha256_cert_fingerprints": [
+        "97:FB:6E:40:F6:C6:A3:4B:47:48:BB:17:23:9B:53:82:7C:FB:9C:FB:00:27:19:44:85:1F:33:88:00:76:AB:A9"
+      ]
+    },
+    "relation_extensions": {
+      "delegate_permission/common.handle_all_urls": {
+        "dynamic_app_link_components": [
+          {
+            "/": "/tankglance/"
+          },
+          {
+            "/": "/tankglance"
+          },
+          {
+            "/": "*",
+            "exclude": true
+          }
+        ]
+      }
+    }
+  }
+]
